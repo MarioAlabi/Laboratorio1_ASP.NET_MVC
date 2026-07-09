@@ -1,0 +1,95 @@
+﻿@{
+    ViewData["Title"] = "Mi Primera Aplicación ASP.NET";
+}
+
+
+
+<div class="text-center">
+
+    <h1 class="display-4, mb-4">Bienvenido</h1>
+
+    <p><strong>Nombre: </strong>Mario Edgardo Villeda Alabi </p>
+
+    <p><strong>Carrera: </strong>Ingenieria en Desarrollo de Software</p>
+
+    <p><strong>Asignatura: </strong>Desarrollo Multiplataforma de Aplicaciones Web</p>
+
+
+    <img src="~/images/Icono.png" class="img-fluid rounded shadow" width="300"/>
+
+    <div class="align-content-center">@DateTime.Now</div>
+</div>
+<div class="container">
+    <h1 class="display-4, align-content-md-start"> Mis proyectos personales</h1>
+    mi proyecto personal mas importante es probablemente mi nas/homeserver cuyos componentes a la fecha son:
+    <table class="table">
+        <thead>
+        <tr>
+            <th scope="col">Capa</th>
+            <th scope="col">Tecnologia</th>
+            <th scope="col">Configuracion</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <th scope="row">Sistema operativo</th>
+            <td>TrueNAS SCALE</td>
+            <td>es el sistema operativo sobre el que corren los pools de almacenamiento, las aplicaciones y maquinas virtuales cuando se requiere</td>
+        </tr>
+        <tr>
+            <th scope="row">Almacenamiento</th>
+            <td>BOOT pool</td>
+            <td>un unico disco ssd sata</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>NVME pool: taquion</td>
+            <td>pool de 2 discos ssd nvme pcie3 de 128gb en espejo para aplicaciones ligeras y bases de datos</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>Pool mecanico: CoreVault</td>
+            <td>pool de 4 discos mecanicos, dos de 1tb y 2 de 4tb en raid 10. para respaldos, proyectos y juegos y almacenar partes pesadas de alguna aplicaciones.</td>
+        </tr>
+        <tr>
+            <th scope="row">Administracion de contenedores</th>
+            <td>Apps nativas de truenas</td>
+            <td>si se puede uso las apps nativas del catalogo de truenas pues es lo mas comodo</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>Dockge</td>
+            <td>uso dockge como administrador de contenedores para aplicaciones o programas ajenos a las aplicaciones de truenas. o cuando debo dar acceso a configurar un contenedor, sin dar permisos a todo el servidor</td>
+        </tr>
+        <tr>
+            <th scope="row">Red</th>
+            <td>Conexion 2.5 gbps</td>
+            <td>Tengo una conexion de 2.5 gbps entre nas y pc, para acceso rapido a aplicaciones y almecenamiento, poder jugar directamente de un nfs share o poder hacer backup o restaurar rapidamente todos mis proyectos de la unieversidad</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>Cloudflare tunnel</td>
+            <td>tunel que utilizo para exponer aplicaciones o servicios web que utilizan el protocolo http/https</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>Playit tunnel</td>
+            <td>tunel que utilizo principalmente para un servidor de minecraft, pues utilica el protocolo udp, con el que cloudflare no es compatible en su version gratuita</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>Headscale+Tailscale</td>
+            <td>utilizo un vps enconomico en europa que actua como controlador para mi red de headscale, que utlizo para dar acceso a servicios como bases de datos a compañeros de la universidad, utilizando el cliente de tailscale</td>
+        </tr>
+        </tbody>
+        
+    </table>
+    <h1 class="display-5">Mejoras a futuro  </h1>
+    <ul class="list-group">
+        <li class="list-group-item">Homogeneizar el almacenamiento masivo (CoreVault): Reemplazar los discos de 1TB por unidades de 4TB para emparejar todo el Pool en capacidad y optimizar el rendimiento del RAID 10.</li>
+        <li class="list-group-item">Redundancia en la unidad de arranque (BOOT Pool): Agregar un segundo disco SSD SATA en espejo (Mirror) para evitar que todo el sistema colapse si el disco de arranque único llega a fallar.</li>
+        <li class="list-group-item">Ampliación del almacenamiento de alta velocidad (Taquion): Actualizar los NVMe actuales a unidades de 250GB o 500GB para tener más margen con las bases de datos y las aplicaciones.</li>
+        <li class="list-group-item">PSistema de Alertas y Monitoreo: Desplegar algun contenedor dedicado a monitorear el estado de salud de los discos, enviando notificaciones automáticas (por ejemplo, a un bot de Discord o Telegram) en caso de fallos.</li>
+    </ul>
+   
+</div>

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Mi Primera Aplicación ASP.NET Core MVC/1.0.0": {
+        "runtime": {
+          "Mi Primera Aplicación ASP.NET Core MVC.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Mi Primera Aplicación ASP.NET Core MVC/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
